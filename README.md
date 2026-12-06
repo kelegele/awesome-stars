@@ -224,6 +224,7 @@
 
 ## Python
 
+- [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) - Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then read the real SGLang source and land your first PR. Available in English and Chinese.
 - [microsoft/UFO](https://github.com/microsoft/UFO) - UFO³: Weaving the Digital Agent Galaxy
 - [e2b-dev/open-computer-use](https://github.com/e2b-dev/open-computer-use) - AI computer use powered by open source LLMs and E2B Desktop Sandbox
 - [global-fde/awesome-fde-resources](https://github.com/global-fde/awesome-fde-resources) - A curated collection of resources, tools, practices, case studies, and opportunities for Forward Deployed Engineers.
