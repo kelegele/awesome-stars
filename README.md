@@ -12,7 +12,6 @@
 - [Clojure](#clojure)
 - [Dart](#dart)
 - [Go](#go)
-- [HLSL](#hlsl)
 - [HTML](#html)
 - [Java](#java)
 - [JavaScript](#javascript)
@@ -83,10 +82,6 @@
 - [Wsine/feishu2md](https://github.com/Wsine/feishu2md) - 一键命令下载飞书文档为 Markdown（寻找维护者）
 - [mojocn/base64Captcha](https://github.com/mojocn/base64Captcha) - captcha of base64 image string
 - [gohugoio/hugo](https://github.com/gohugoio/hugo) - The world’s fastest framework for building websites.
-
-## HLSL
-
-- [skuza-oss/vodka](https://github.com/skuza-oss/vodka) - VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 
 ## HTML
 
